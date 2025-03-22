@@ -62,7 +62,6 @@
 
 > **Ghi chú:** Phép toán `A & B` trả về `1` chỉ khi cả hai bit đều là `1`.  
 
-### Ví dụ C:
 ```c
 #include <stdio.h>
 
